@@ -1,0 +1,6 @@
+{
+  "name": "Study Master",
+  "description": "Premium black & white offline-first Android Study App. Features roles (admin/student), video playback tracking, offline downloads, progress dashboards, study timers, and AI-generated quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

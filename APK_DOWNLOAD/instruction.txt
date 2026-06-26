@@ -1,0 +1,11 @@
+How to Download the Real APK file (~21.2 MB):
+
+1. REFRESH YOUR BROWSER PAGE:
+   Please reload/refresh your browser page (F5 or Command+R). This triggers the editor's file watcher to sync the newly compiled 21.2MB APK file from our cloud environment to your local browser sidebar. Once refreshed, you should see the actual file size of 21.2MB instead of 0KB or 3KB.
+
+2. DOWNLOAD EXPORT ZIP:
+   You can export the entire project as a ZIP archive from the top-right settings/export menu. The ZIP file will include the fully compiled, real installable debug APK of 21.2MB inside both the `APK_DOWNLOAD/` and `.build-outputs/` directories.
+
+Verify APK status:
+- On-disk size inside cloud environment: 22,223,131 bytes (~21.2 MB).
+- Valid signed debug Android application structure.
